@@ -1,7 +1,7 @@
 const projects = [
       { title: 'Calculator', desc: 'Basic calculator with keyboard support.', path: 'calculator/index.html' },
       { title: 'Bookmark', desc: 'Save and manage quick links locally.', path: 'Bookmark/index.html' },
-      { title: 'CGPA Calculator', desc: 'Calculate GPA/CGPA for semesters.', path: 'CGPA calci/index.html' },
+      { title: 'RandomPasswordGenerator', desc: 'Basic Random Password Generator', path: 'RandomPasswordGenerator/index.html' },
       { title: 'Employee App', desc: 'Simple CRUD demo for employees.', path: 'EmployeeApp/index.html' },
       { title: 'Memory Game', desc: 'Classic card matching game.', path: 'Memory_Game/index.html' },
       { title: 'Movie App', desc: 'Search and browse movies.', path: 'Movie_APP/index.html' }
